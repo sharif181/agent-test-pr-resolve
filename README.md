@@ -60,9 +60,14 @@ Server listens on http://127.0.0.1:8000.
 | Method | Path | Response                      |
 | ------ | ---- | ----------------------------- |
 | GET    | `/`  | `{"message": "Hello, World!"}` |
+| GET    | `/health` | `{"status": "ok"}` |
 
 ```bash
 curl http://127.0.0.1:8000/
+```
+
+```bash
+curl http://127.0.0.1:8000/health
 ```
 
 ## API documentation
