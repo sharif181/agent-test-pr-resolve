@@ -15,7 +15,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         version=settings.app_version,
         debug=settings.debug,
     )
-    app.include_router(api_router, prefix=settings.api_prefix)
+    app.include_router(api_router, prefix=settings.api_prefix.rstrip("/"))
     return app
 
 
